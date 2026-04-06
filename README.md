@@ -31,7 +31,3 @@ java.lang.NullPointerException
 ```bash
 mvn compile exec:java -q
 ```
-
-## Solution
-
-Ensure `NameResolver.getServiceAuthority()` always returns a non-empty, valid authority string. If no authority is configured, derive one from the service path or use a fallback value like `grpc-default-authority`.
